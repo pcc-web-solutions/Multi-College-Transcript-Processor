@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Registered Institutions</title>
+</head>
+<body>
+<div class="card card-info card-outline">
+	<div class="card-header">
+		<span class="card-title">
+			<button type="button" class="btn-sm btn-info btn-flat" data-toggle="modal" onclick="showModal('#newInstitution')">
+				<i class="fa fa-plus"></i>&nbsp New
+			</button>
+			
+		</span>
+	</div>
+	<div class="card-body">
+		<div class="table-responsive">
+			<table id="example1" class="table-bordered table-striped text-nowrap" style="width: 100%;">
+				<thead>
+					<tr>
+						<th>#</th>
+						<th>Code</th>
+						<th>Institution Name</th>
+						<th>Type</th>
+						<th>Email 1</th>
+						<th>Email 2</th>
+						<th>Telephone 1</th>
+						<th>Telephone 2</th>
+						<th>Address</th>
+						<th>HasBranch</th>
+						<th>Reg. Date</th>
+						<th>Status</th>
+					</tr>
+				</thead>
+				<tbody id="inst_records"></tbody>
+			</table>
+		</div>
+	</div>
+</div>
+</body>
+<script type="text/javascript">
+	$(document).ready(function(){
+		$("button[name=saveInstitution]").click(function(){
+			saveInstitution()
+		})
+	})
+</script>
+</html>
+
